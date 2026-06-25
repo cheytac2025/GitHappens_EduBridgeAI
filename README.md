@@ -1,3 +1,5 @@
+TOPIC: AI-Powered Study Companion for Filipino Learners
+
 # GitHappens_EduBridgeAI
   EduBridge AI is an AI-powered learning companion designed to make learning more accessible for Filipino students. The application provides personalized explanations in English or Filipino, adapts lessons based on the student's grade level, generates practice exercises, evaluates answers, and recommends what to study next. 
   The project aims to address common learning challenges such as limited access to tutors, language barriers, connectivity constraints, and the lack of personalized academic guidance.
